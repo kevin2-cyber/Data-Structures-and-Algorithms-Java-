@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TestMainClass" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-06-23T16:19:26" hostname="Kimi-Kevin.local" time="0.03">
+  <properties/>
+  <testcase name="[1] Naruto" classname="TestMainClass" time="0.026"/>
+  <testcase name="[2] Sasuke" classname="TestMainClass" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

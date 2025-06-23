@@ -1,0 +1,45 @@
+type: edu
+custom_name: Popping
+files:
+  - name: src/Stack.java
+    visible: true
+    placeholders:
+      - offset: 130
+        length: 36
+        placeholder_text: "/* TODO: implement stack's push() */"
+        dependency:
+          section: 02-SequentialDataStructure
+          lesson: stack
+          task: push
+          file: src/Stack.java
+          placeholder: 1
+        initial_state:
+          length: 36
+          offset: 130
+        initialized_from_dependency: false
+        encrypted_possible_answer: x//qtwH41m0tQYE2j0IBHw==
+        selected: false
+        status: Unchecked
+        is_visible: false
+      - offset: 203
+        length: 27
+        placeholder_text: "/* TODO: implement pop() */"
+        initial_state:
+          length: 27
+          offset: 203
+        initialized_from_dependency: false
+        encrypted_possible_answer: 29RAbWKPw7eiuwUR+a3Bq81YGFlEu8u783SLjXlSDm0=
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: src/LinkedList.java
+    visible: false
+    learner_created: false
+  - name: src/AbstractList.java
+    visible: false
+    learner_created: false
+  - name: test/TestStack.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

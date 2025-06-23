@@ -1,0 +1,42 @@
+type: edu
+custom_name: Adjacency List
+files:
+  - name: src/Graph.java
+    visible: true
+    placeholders:
+      - offset: 214
+        length: 54
+        placeholder_text: "/* TODO: implement an adjacency list (map) creation */"
+        initial_state:
+          length: 54
+          offset: 214
+        initialized_from_dependency: false
+        encrypted_possible_answer: m+055IC3JZJAatcAlOuMqOpMdSnog95jbrTvGKfiM/+CfL0FDVcvyhu7+DPEElHA
+        selected: false
+        status: Unchecked
+      - offset: 490
+        length: 34
+        placeholder_text: "/* TODO: create a directed edge */"
+        initial_state:
+          length: 34
+          offset: 490
+        initialized_from_dependency: false
+        encrypted_possible_answer: c82/ZO5ZdBhYVdPZ8l3+LwTVk36NL/6regC6wQFAxazmbX9Fm5tnxodMSHuJVfm4
+        selected: false
+        status: Unchecked
+      - offset: 583
+        length: 56
+        placeholder_text: "/* TODO: returns the adjacency list (map) of the node */"
+        initial_state:
+          length: 56
+          offset: 583
+        initialized_from_dependency: false
+        encrypted_possible_answer: O9VotFX89gLCiPsuNaQUVJMqUwlp8OkCAXDszXgM42Q=
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/TestGraphRepresentation.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1

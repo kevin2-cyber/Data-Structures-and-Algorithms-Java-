@@ -1,0 +1,22 @@
+type: edu
+custom_name: Recursive Fibonacci
+files:
+  - name: src/Fibonacci.java
+    visible: true
+    placeholders:
+      - offset: 68
+        length: 46
+        placeholder_text: "/* TODO: implement the fibonacci recurrence */"
+        initial_state:
+          length: 46
+          offset: 68
+        initialized_from_dependency: false
+        encrypted_possible_answer: mAXOGXWK7fgfmkrLyXVKfc/QpOx58QI/OCs+GNPbNQntRsTkq2d+55MSz33xNbJqN0Gj4mnO9DRIrx3Ez4Q2F5TEwWUX63QnZ5kizGy1x6A=
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: test/TestFibonacci.java
+    visible: false
+    learner_created: false
+status: Unchecked
+record: -1
